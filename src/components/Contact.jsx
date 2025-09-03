@@ -11,9 +11,9 @@ export default function Contact() {
   return (
     <Section id="contact">
       <h2>Contact Me</h2>
-      <p>Email: <a href="mailto:arsal@example.com">arsal@example.com</a></p>
-      <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile">My Profile</a></p>
-      <p>GitHub: <a href="https://github.com/yourgithub">My GitHub</a></p>
+      <p>Email: <a href="mailto:muhammadarsalattari.com">arsal@example.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/muhammad-arsal-a71485378?">Linkedin</a></p>
+      <p>GitHub: <a href="https://github.com/muhammadarsalattari">My GitHub</a></p>
     </Section>
   );
 }
